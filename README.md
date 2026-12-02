@@ -64,7 +64,7 @@ And if it all sounds good but a little intimidating — the extracting, the laun
 
 ## You won't have to do this alone
 
-The best part: point any AI assistant at **[our help-desk guide](https://renewablerevolt.org/ai.html)** and it can walk you through every step — the Fit Check analysis, downloading and installing, troubleshooting, even customizing your stack.  We wrote that guide *for the AI*, so it can give you confident, accurate help with RR AI from start to finish.  Hand it the link and ask.
+The best part: point any AI assistant at **[our help-desk guide](https://renewablerevolt.org/RR-ai-help-desk.html)** and it can walk you through every step — the Fit Check analysis, downloading and installing, troubleshooting, even customizing your stack.  We wrote that guide *for the AI*, so it can give you confident, accurate help with RR AI from start to finish.  Hand it the link and ask.
 
 ---
 
