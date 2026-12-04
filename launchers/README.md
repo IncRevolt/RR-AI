@@ -14,9 +14,8 @@ See `../docs/TIER-DIFFERENCES.md` for what each tier runs.
 
 ## The model payload is NOT in the repo
 The launchers point at `C:\Users\Public\RenewableRevolt\` (engine + models +
-webui). That folder is the **Release asset**, built by **7-zip-slicing a golden
-v7.5 machine's `RenewableRevolt` folder** into volumes (see release notes), not a
-downloader script and not committed to git (`.gitignore` blocks `*.gguf` etc.).
+webui), which ships as the **Release asset** — download it from the repo's
+Releases, not from the source tree (`.gitignore` blocks `*.gguf` etc.).
 
 ## LibreWolf detection
 All three Vulkan launchers run `where librewolf.exe` first, then fall back to
