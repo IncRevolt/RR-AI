@@ -1,6 +1,8 @@
 <!-- RR AI content version 1.4 · pairs with llms-rr-ai-help-desk.txt v1.4 · LOCKSTEP: change one, change both, keep versions equal · revised 2026-12-02 -->
 # RR AI — a private AI that runs on your own machine
 
+**Version:** 1.0.0
+
 From [Renewable Revolt](https://renewablerevolt.org), a veteran-owned 501(c)(3) nonprofit.
 
 ---
