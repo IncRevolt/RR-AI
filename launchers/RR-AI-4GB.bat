@@ -1,7 +1,9 @@
 @echo off
 REM ============================================================
 REM  RENEWABLE REVOLT AI  -  4 GB build
-REM  build 2026-11-13   (+ engine-start detection + LibreWolf multi-path)
+REM  build 2026-12-10   (+ engine-start detection + LibreWolf multi-path)
+REM  2026-12-10: 4GB has one image model - [2] now launches it
+REM              directly instead of opening a one-item submenu.
 REM  Text  -> llama-server (port 8080)
 REM  Image -> sd-server    (port 7860)
 REM ============================================================
@@ -23,16 +25,16 @@ echo -----------------------------------------------------------
 echo    TEXT      (opens 127.0.0.1:8080)
 echo      [1] Quick          - Bonsai 8B
 echo.
-echo    IMAGES    (opens Image Studio menu)
-echo      [2] Image Studio   - make images
+echo    IMAGES    (opens 127.0.0.1:7860)
+echo      [2] Make Images    - DreamShaper 8
 echo ===========================================================
-echo   build 2026-11-13
+echo   build 2026-12-10
 echo.
 choice /c 12 /n /m "Press 1-2: "
 set "sel=%errorlevel%"
 echo.
 echo   [you pressed %sel%]
-if "%sel%"=="2" goto imagemenu
+if "%sel%"=="2" goto ds8
 if "%sel%"=="1" goto quick
 goto menu
 
@@ -74,28 +76,7 @@ if not defined LW for %%I in (librewolf.exe) do if not "%%~$PATH:I"=="" set "LW=
 if defined LW ( start "" "%LW%" "http://127.0.0.1:8080" ) else ( echo LibreWolf not found - opening default browser. ^& start "" "http://127.0.0.1:8080" )
 exit
 
-REM ====================  IMAGE STUDIO  ====================
-:imagemenu
-cls
-echo ===========================================================
-echo    RENEWABLE REVOLT AI  -  IMAGE STUDIO   (opens 127.0.0.1:7860)
-echo    Pick an image model.  (The page sets the right options.)
-echo.
-echo    SD 1.5   (fast):
-echo      [1] DreamShaper 8      versatile all-rounder
-echo.
-echo      [0] Back
-echo ===========================================================
-echo   build 2026-11-13
-echo.
-choice /c 10 /n /m "Press 0-1: "
-set "isel=%errorlevel%"
-echo.
-echo   [you pressed %isel% in image menu]
-if "%isel%"=="2" goto menu
-if "%isel%"=="1" goto ds8
-goto imagemenu
-
+REM ====================  IMAGE ENGINE  ====================
 :ds8
 echo   ^> Launching IMAGE engine on 7860 : DreamShaper 8
 taskkill /f /im sd-server.exe >nul 2>&1 & taskkill /f /im llama-server.exe >nul 2>&1
@@ -122,10 +103,10 @@ echo   *** The IMAGE engine stopped during startup. ***
 echo   Most likely: not enough VRAM for this model, a missing model file,
 echo   or a missing VAE.  The minimized "RR-ImageEngine 7860" window has
 echo   the exact reason - open it from the taskbar to read it.
-echo   Tip: try an SD 1.5 option (lighter) before SDXL or Z-Image.
+echo   Tip: close other GPU apps and try again.
 echo.
 pause
-goto imagemenu
+goto menu
 :ri
 set "LW="
 if exist "%ProgramFiles%\LibreWolf\librewolf.exe" set "LW=%ProgramFiles%\LibreWolf\librewolf.exe"
