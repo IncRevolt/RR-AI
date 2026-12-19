@@ -2,6 +2,14 @@
 
 Newest first.  Versioning follows Semantic Versioning (MAJOR.MINOR.PATCH); the version is the GitHub Release tag.
 
+## v1.0.1 — 2026-12-19
+
+### Changed
+- Brand tagline: the header tagpill in `docs/stack.html` now reads **Private · Open · No Subscriptions** (was "Offline").  "Open" holds for every machine regardless of connectivity (FOSS stack, open models, open license, no lock-in) and survives the planned remote/web-access rev, where "Offline" would contradict it.
+
+### Unchanged (by design)
+- Factual "offline" capability copy (README, the stack.html meta description, the privacy note) is accurate for the shipped offline-configured product and is left as-is; it is queued for rescoping when the web-access rev lands.  Content version stays 1.5 (help-desk prose did not change).
+
 ## v1.0.0 — 2026-12-10
 
 First formal versioned release of the RR AI local-AI stack.
