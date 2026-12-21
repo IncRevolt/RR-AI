@@ -2,6 +2,14 @@
 
 Newest first.  Versioning follows Semantic Versioning (MAJOR.MINOR.PATCH); the version is the GitHub Release tag.
 
+## v1.0.2 — 2026-12-21
+
+### Added
+- `docs/stack.html` now carries a lockstep stamp (`<!-- RR AI Stack · content v1.0.2 · lockstep: renewablerevolt.org/stack.html -->`) pinning its model/machine matrix to the published `renewablerevolt.org/stack.html` copy.  Matrix payload (model rows, machine columns, per-cell counts) confirmed identical to the website copy at content v1.0.2; page chrome is not part of the lockstep.
+
+### Unchanged (by design)
+- Help-desk content version stays 1.5 (help-desk prose did not change).  Factual "offline" capability copy is retained per the shipped offline-configured product; the header tagpill remains **Private · Open · No Subscriptions**.
+
 ## v1.0.1 — 2026-12-19
 
 ### Changed
